@@ -1,0 +1,8 @@
+/**
+ * DigiPay — WooCommerce admin (order metabox fields).
+ */
+
+.digipay-order-type-select {
+    display: block;
+    width: 100%;
+}
