@@ -1,0 +1,10 @@
+{
+    "name": "armin/wp-digipay-v1.7.2",
+    "authors": [
+        {
+            "name": "armin-em",
+            "email": "armin-em@users.noreply.github.com"
+        }
+    ],
+    "require": {}
+}
